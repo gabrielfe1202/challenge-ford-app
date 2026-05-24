@@ -1,35 +1,40 @@
-# Expo Auth App
+## Challenge Ford
 
-Aplicativo mobile de autenticação desenvolvido com React Native e Expo.
+## Integrantes do Grupo
+- Leonardo Correa de Mello | RM 555573
+- Felipe Soares Xavier | RM 556931
+- Pedro Visconti Guidotte | RM 556630
+- Herbert de Sousa Vilela | RM 555701
+- Gabriel Figueira Flora | RM 556476
 
-## 🚀 Recursos
+## Recursos
 
 - ✅ Autenticação com Firebase
 - ✅ Telas de Login e Cadastro
 - ✅ Navegação entre telas
 - ✅ Gerenciamento de usuários
 
-## 📱 Telas
+## Telas
 
 - **LoginScreen** - Tela de acesso
 - **RegisterScreen** - Tela de cadastro
 - **HomeScreen** - Página inicial
 - **DetailsScreen** - Detalhes adicionais
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 - React Native
 - Expo
 - Firebase
 - React Navigation
 
-## 📦 Instalação
+## Instalação
 
 ```bash
 npm install
 ```
 
-## 🏃 Executar
+## Executar
 
 ```bash
 # Iniciar no Expo
@@ -45,7 +50,7 @@ npm run ios
 npm run web
 ```
 
-## 📁 Estrutura
+## Estrutura
 
 ```
 src/
